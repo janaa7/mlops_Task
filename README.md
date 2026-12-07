@@ -14,7 +14,3 @@ py -3.11 -m venv .venv
 ```
 
 Open [http://127.0.0.1:8000](http://127.0.0.1:8000), click the example below the input, and click **Submit**.
-
-## Submission
-
-Once the model generates the function, capture a screenshot that shows both the prompt and the generated code. Save it as `screenshot.png` in this project folder. Create a public GitHub repository named `local-ai-assistant` and upload the project files, including the `app` folder and screenshot. Submit the repository URL, `app/main.py`, and the screenshot.
